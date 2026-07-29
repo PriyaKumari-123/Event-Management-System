@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Events | Event Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">EventHub</div>
+        <nav>
+            <a href="Home1.html">Home</a>
+            <a href="events.html">Events</a>
+            <a href="contact.html">Contact</a>
+            <a href="register.php" class="btn">Register Here</a>
+        </nav>
+    </header>
+
+    <section class="container">
+        <h2>Upcoming Events</h2>
+
+        <div class="card">
+            <h3>Tech Conference 2026</h3>
+            <p>Date: 15 March 2026</p>
+            <p>Location: Delhi</p>
+
+            <a href="event-details.php?event=Tech Conference 2026" class="btn">View Details</a>
+
+            <div id="tech" style="display:none; margin-top:10px;">
+                <p><b>Time:</b> 10:00 AM - 5:00 PM</p>
+                <p><b>Organizer:</b> EventHub</p>
+                <p><b>Speaker:</b> Industry Experts</p>
+                <p><b>Description:</b> Learn about AI, Cloud, and emerging technologies.</p>
+                <p><b>Seats Available:</b> 200</p>
+
+                <a href="register.php?event=Tech Conference 2026" class="btn">Register</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>AI Workshop</h3>
+            <p>Date: 25 March 2026</p>
+            <p>Location: Mumbai</p>
+            <a href="event-details.php?event=AI Workshop" class="btn">View Details</a>
+
+            <div id="ai" style="display:none;">
+                <p><b>Time:</b> 11:00 AM - 4:00 PM</p>
+                <p><b>Organizer:</b> EventHub</p>
+                <p><b>Description:</b> Hands-on workshop on Artificial Intelligence.</p>
+                <p><b>Seats:</b> 100</p>
+
+                <a href="register.php?event=AI Workshop" class="btn">Register</a>
+            </div>
+        </div>
+        <div class="card">
+            <h3>Hackathon 2026</h3>
+            <p>Date: 10 April 2026</p>
+            <p>Location: Bangalore</p>
+            <a href="event-details.php?event=Hackathon 2026" class="btn">View Details</a>
+
+            <div id="hack" style="display:none;">
+                <p><b>Duration:</b> 24 Hours</p>
+                <p><b>Team Size:</b> 2-4 Members</p>
+                <p><b>Prize:</b> ₹50,000</p>
+
+                <a href="register.php?event=Hackathon 2026" class="btn">Register</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Startup Meetup</h3>
+            <p>Date: 20 April 2026</p>
+            <p>Location: Delhi</p>
+            <a href="event-details.php?event=Startup Meetup" class="btn">View Details</a>
+
+            <div id="startup" style="display:none;">
+                <p><b>Guests:</b> Startup Founders</p>
+                <p><b>Networking Session:</b> Yes</p>
+                <p><b>Description:</b> Meet investors and entrepreneurs.</p>
+
+                <a href="register.php?event=Startup Meetup" class="btn">Register</a>
+            </div>
+        </div>
+
+    </section>
+
+</body>
+
+</html>
